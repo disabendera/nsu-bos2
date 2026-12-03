@@ -1,0 +1,70 @@
+Second 1:
+Reader 1: iterations = 8924, count = 497
+Reader 2: iterations = 8926, count = 481
+Reader 3: iterations = 8923, count = 6
+Shuffler 1: iterations = 8910, swaps = 4450613
+Shuffler 2: iterations = 8909, swaps = 4449910
+Shuffler 3: iterations = 8910, swaps = 4450570
+Second 2:
+Reader 1: iterations = 18438, count = 497
+Reader 2: iterations = 18441, count = 485
+Reader 3: iterations = 18436, count = 18
+Shuffler 1: iterations = 18413, swaps = 9197362
+Shuffler 2: iterations = 18413, swaps = 9197170
+Shuffler 3: iterations = 18415, swaps = 9198305
+Second 3:
+Reader 1: iterations = 27593, count = 506
+Reader 2: iterations = 27594, count = 480
+Reader 3: iterations = 27593, count = 13
+Shuffler 1: iterations = 27558, swaps = 13765168
+Shuffler 2: iterations = 27558, swaps = 13765203
+Shuffler 3: iterations = 27559, swaps = 13765678
+Second 4:
+Reader 1: iterations = 36755, count = 509
+Reader 2: iterations = 36760, count = 483
+Reader 3: iterations = 36757, count = 7
+Shuffler 1: iterations = 36711, swaps = 18337241
+Shuffler 2: iterations = 36710, swaps = 18336493
+Shuffler 3: iterations = 36710, swaps = 18336665
+Second 5:
+Reader 1: iterations = 46158, count = 485
+Reader 2: iterations = 46163, count = 511
+Reader 3: iterations = 46161, count = 5
+Shuffler 1: iterations = 46108, swaps = 23031035
+Shuffler 2: iterations = 46108, swaps = 23030786
+Shuffler 3: iterations = 46107, swaps = 23030450
+Second 6:
+Reader 1: iterations = 55029, count = 486
+Reader 2: iterations = 55041, count = 489
+Reader 3: iterations = 55035, count = 14
+Shuffler 1: iterations = 54970, swaps = 27457520
+Shuffler 2: iterations = 54970, swaps = 27457459
+Shuffler 3: iterations = 54969, swaps = 27457040
+Second 7:
+Reader 1: iterations = 63649, count = 503
+Reader 2: iterations = 63665, count = 483
+Reader 3: iterations = 63655, count = 18
+Shuffler 1: iterations = 63577, swaps = 31756887
+Shuffler 2: iterations = 63578, swaps = 31756971
+Shuffler 3: iterations = 63575, swaps = 31755809
+Second 8:
+Reader 1: iterations = 72801, count = 498
+Reader 2: iterations = 72818, count = 507
+Reader 3: iterations = 72803, count = 9
+Shuffler 1: iterations = 72723, swaps = 36325204
+Shuffler 2: iterations = 72721, swaps = 36324011
+Shuffler 3: iterations = 72718, swaps = 36322583
+Second 9:
+Reader 1: iterations = 81607, count = 497
+Reader 2: iterations = 81630, count = 492
+Reader 3: iterations = 81612, count = 6
+Shuffler 1: iterations = 81519, swaps = 40718806
+Shuffler 2: iterations = 81520, swaps = 40719121
+Shuffler 3: iterations = 81518, swaps = 40718231
+Second 10:
+Reader 1: iterations = 90083, count = 512
+Reader 2: iterations = 90097, count = 482
+Reader 3: iterations = 90079, count = 5
+Shuffler 1: iterations = 89979, swaps = 44944622
+Shuffler 2: iterations = 89979, swaps = 44944362
+Shuffler 3: iterations = 89977, swaps = 44943544
